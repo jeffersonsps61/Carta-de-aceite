@@ -1,7 +1,6 @@
 streamlit
-st-files-connection
-gspread
-google-auth
+st-gsheets-connection
+pandas
 reportlab
 qrcode
 pillow
