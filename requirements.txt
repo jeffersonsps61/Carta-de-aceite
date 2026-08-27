@@ -1,0 +1,7 @@
+streamlit
+st-files-connection
+gspread
+google-auth
+reportlab
+qrcode
+pillow
